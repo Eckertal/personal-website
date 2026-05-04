@@ -8,7 +8,7 @@ I think rejections are an important indicator of whether you have put yourself "
 
 ### 2026
 
-- Reviewer 3 in peak condition, suggests that I reconsider career choices (1&2 were nicer though) 💔
+- Reviewer 3 in peak condition 💔
 
 
 ### 2025
