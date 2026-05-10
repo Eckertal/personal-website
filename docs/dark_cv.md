@@ -3,12 +3,12 @@ hide:
     - navigation
 --- 
 
-I think rejections are an important indicator of whether you have put yourself "out there". After all, can't be rejected if you are not trying. So, here are my failures and rejections!
+I think rejections are an important indicator of whether you have put yourself "out there". After all, can't be rejected if you are not trying. Looking at other people's academic CVs can be so demoralizing, while rejection and serious (sometimes unconstructive) criticism are so common in academia. So, here are my failures and rejections!
 
 
 ### 2026
 
-- Reviewer 3 in peak condition 💔
+- Pasted reviewer comments on my last postdoc paper into word - 28 pages 💔
 
 
 ### 2025
