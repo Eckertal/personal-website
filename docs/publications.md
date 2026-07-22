@@ -7,9 +7,15 @@ See also my profile on [Google Scholar](https://scholar.google.com/citations?hl=
 
 ## Post-doc
 
+### 2026
+
+- Martin, J.; Fisher, V. L.; Eckert, A. L.; Powers, A.; Sterzer, P. (2026) Individual threat-relevance accelerates belief-updating in conditioned hallucinations. [Scientific Reports](https://www.nature.com/articles/s41598-026-52299-9)
+
 ### 2025
 
 - Eckert, A. L. (2025) Cognitive control under active inference: from habits to metacognition. Comment on "Active inference and cognitive control: Balancing deliberation and habits through precision optimization" by Riccardo Proietti, Thomas Parr, Allessia Tessari, Karl Friston & Giovanni Pezzulo. [Physics of Life Reviews](https://www.sciencedirect.com/science/article/abs/pii/S1571064525001484?via%3Dihub)
+
+- Schaub, A. C.; Eckert, A. L.; Nuiten, S. A.; Weilnhammer, V.; Sterzer, P. (2025) Reduced weighting of short-term perceptual priors during auditory perceptual decision-making in psychosis-prone individuals. [BMC Biology](https://link.springer.com/article/10.1186/s12915-025-02412-7) 
 
 - Eckert, A. L.; Fuehrer, E.; Schmitter, C.; Straube, B.; Fiehler, K.; Endres, D. (2025) Modelling sensory attenuation as Bayesian causal inference across two datasets. [PLOS One](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0317924)
 
